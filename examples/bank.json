@@ -1,0 +1,10 @@
+[
+  {"id": "alg-01", "topic": "Algebra", "difficulty": "intro"},
+  {"id": "alg-02", "topic": "Algebra", "difficulty": "intro"},
+  {"id": "alg-03", "topic": "Algebra", "difficulty": "stretch"},
+  {"id": "geo-01", "topic": "Geometry", "difficulty": "intro"},
+  {"id": "geo-02", "topic": "Geometry", "difficulty": "intro"},
+  {"id": "geo-03", "topic": "Geometry", "difficulty": "intro"},
+  {"id": "stat-01", "topic": "Statistics", "difficulty": "stretch"},
+  {"id": "stat-02", "topic": "Statistics", "difficulty": "stretch"}
+]
